@@ -1,0 +1,49 @@
+Cual es el punto mas debil de PGP:
+- PGP depende demasiado del manejo correcto de las claves publicas y privadas para que los mensajes no puedan ser desencriptados por terceras personas.
+
+Cuando es conveniente utilizar solamente cifrado simetrico:
+- Cuando existe una manera segura de compartir la clave entre las dos personas sin riesgo. Ademas cuando se quiere hacer un cifrado mas rapido.
+
+En que consiste el ciclo de vida del desarrollo de software seguro?:
+Se refiere a aplicar metodos de seguridad en cada paso del desarrollo en vez de tener que esperar hasta el final para terminar parchando el proyecto. 
+
+Pasos:
+Planificacion:
+- Identificar requisitos de seguridad desde el inicio (confidencialidad, integridad, disponibilidad).
+- Evaluar normativas o estándares que debe cumplir (ej. GDPR, PCI-DSS).
+- Analizar amenazas iniciales y casos de uso malicioso.
+
+Diseno:
+- Diseñar con principios de seguridad: least privilege, defense in depth, fail securely.
+- Modelado de amenazas (ej. STRIDE).
+- Selección de algoritmos y protocolos seguros (ej. AES, TLS).
+- Definir mecanismos de autenticación y autorización.
+
+Implementación / Desarrollo
+- Usar prácticas de codificación segura (evitar SQL Injection, XSS, buffer overflow).
+- Revisiones de código (peer review, análisis estático).
+- Uso de librerías y dependencias seguras y actualizadas.
+- Aplicar control de versiones con buenas políticas de acceso.
+
+Pruebas
+- Pruebas de seguridad específicas (fuzzing, pruebas de penetración, análisis dinámico).
+- Validación de entrada/salida de datos.
+- Escaneo de vulnerabilidades.
+- Revisión de que se cumplen los requisitos de seguridad definidos al inicio.
+
+Despliegue
+- Configuración segura de servidores, bases de datos y redes.
+- Uso de certificados digitales y cifrado en tránsito y reposo.
+- Minimizar superficie de ataque (cerrar puertos, deshabilitar servicios innecesarios).
+- Aplicar principios de DevSecOps para integración continua con seguridad.
+
+Mantenimiento
+- Monitoreo de incidentes y logs.
+- Actualización de parches de seguridad.
+- Gestión de vulnerabilidades descubiertas después del despliegue.
+- Respuesta a incidentes (incident response plan).
+
+Retiro
+- Eliminación segura de datos.
+- Retiro de claves, certificados y cuentas relacionadas.
+- Avisar a usuarios y clientes para migrar a versiones soportadas.

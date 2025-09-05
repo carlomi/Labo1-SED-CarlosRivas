@@ -1,0 +1,417 @@
+    1  npm create vite@latest
+    2  npm install
+    3  sudo apt install npm
+    4  sudo npm -g install create-react-app
+    5  npm fund
+    6  sudo npm -g install create-react-app
+    7  sudo npm install -g npm@latest
+    8  sudo npm -g install create-react-app
+    9  npm cache clean --force
+   10  sudo npm -g install create-react-app
+   11  sudo npm install -g npm@latest
+   12  sudo npm -g install create-react-app
+   13  apt-get install git
+   14  sudo apt-get install git
+   15  sudo apt-get install gnupg
+   16  gpg --full-generate-key
+   17  gpg --list-secret-keys --keyid-format=long
+   18  gpg --armor --export 02CB767EE6371FD3
+   19  git config --global commit.gpgsign true
+   20  npm dev run
+   21  npm run dev
+   22  npm create vite@latest
+   23  cd Test
+   24  npm install
+   25  npm i react-icons
+   26  npm run dev
+   27  xset led off
+   28  xset
+   29  xset led off
+   30  xled led off
+   31  git clone https://github.com/carlomi/web_Labo6.git
+   32  npm init -y
+   33  npm install express
+   34  npm install pug
+   35  git add . 
+   36  git commit -m "Labo terminado"
+   37  git config --global user.email "00001323@uca.edu.sv"
+   38  git config --global user.name "Carlos Rivas"
+   39  git commit -m "Labo terminado"
+   40  git config --global user.name "Carlomi"
+   41  git commit -m "Labo terminado"
+   42  git config --global user.email "carlosrrivas3@gmail.com"
+   43  git commit -m "Labo terminado"
+   44  git config --global user.email "000001323@uca.edu.sv"
+   45  git commit -m "Labo terminado"
+   46  [200~gpg --full-generate-key
+   47  gpg --full-generate-key
+   48  gpg --list-secret-keys --keyid-format=long
+   49  git config --global user.name "Carlos Rivas"
+   50  git commit -m "Labo terminado"
+   51  gpg --list-secret-keys --keyid-format=long
+   52  gpg --armor --export 8BA2FB8EEA599B27
+   53  git config --local commit.gpgsign true
+   54  gpg --list-secret-keys --keyid-format LONG
+   55  git config --local user.signingkey "8BA2FB8EEA599B27"
+   56  git commit -m "Labo terminado"
+   57  git push
+   58  node app.js
+   59  git clone https://github.com/UCASV/02-2024-programacion-web-lab5-react-carlomi.git
+   60  cd Parcial2-CarlosRivas/
+   61  npm i react-icons
+   62  git add .
+   63  git commit -m "Copia del Labo 5"
+   64  gpg --list-secret-keys --keyid-format=long
+   65  git config --global user.signingkey 02CB767EE6371FD3
+   66  git commit -m "Copia del Labo 5"
+   67  git push
+   68  git clone https://github.com/carlomi/Ejemplo-React.git
+   69  git clone https://github.com/UCASV/02-2024-parcial-2-secci-n-2-carlomi.git
+   70  cd ./02-2024-parcial-2-secci-n-2-carlomi/
+   71  npm create vite@latest
+   72  npm install
+   73  npm run dev
+   74  cd Parcial2-CarlosRivas/
+   75  npm run dev
+   76  npm install
+   77  npm run dev
+   78  npm i react-icons
+   79  cd ls
+   80  ls
+   81  cd Documents/
+   82  ls
+   83  cd 02-2024-parcial-2-secci-n-2-carlomi/
+   84  npm create vite@latest
+   85  cd Client/
+   86  npm install
+   87  npm run dev
+   88  npm init -y
+   89  npm install express
+   90  npm install pug
+   91  curl -X PUT http://localhost:3000/items/5
+   92  curl -X PUT http://localhost:3000/items/
+   93  curl -X PUT http://localhost:3000/items/1
+   94  CURL https://fakestoreapi.com/products
+   95  curl "https://fakestoreapi.com/products"
+   96  git add . 
+   97  git commit -m "RESTful API implementada"
+   98  git push
+   99  cd Server/
+  100  npm install cors
+  101  cd Client/
+  102  npm install axios
+  103  npm dev run
+  104  npm run dev
+  105  npm i react-icons
+  106  cd Server/
+  107  npm install uuid
+  108  npm run dev
+  109  npm install
+  110  npm run dev
+  111  npm run
+  112  npm run dev
+  113  npm dev run
+  114  npm run dev
+  115  curl -X POST http://localhost:3000/items -H "Content-Type: application/json" -d '{productId: 1}'
+  116  curl -X POST http://localhost:3000/items -H "Content-Type: application/json" -d '{"productId": 1}'
+  117  curl -X POST http://localhost:3000/items -H "Content-Type: application/json" -d '{"productId": 2}'
+  118  curl -X GET http://localhost:3000/items
+  119  curl -X PUT http://localhost:3000/items/7e92225d-7796-4953-9d58-da10769d3b88
+  120  curl -X GET http://localhost:3000/items
+  121  curl -X DELETE http://localhost:3000/items/1
+  122  curl -X DELETE http://localhost:3000/items/7e92225d-7796-4953-9d58-da10769d3b88
+  123  curl -X DELETE http://localhost:3000/items/1
+  124  curl -X GET http://localhost:3000/items
+  125  curl -x GET http://localhost:3000/items
+  126  sudo apt install curl
+  127  curl -x GET http://localhost:3000/items
+  128  curl --noproxy "*" -X GET http://localhost:3000/items
+  129  curl -X POST http;//localhost:3000/items/1
+  130  curl -X POST http://localhost:3000/items/1
+  131  curl -X POST http://localhost:3000/items
+  132  curl -X POST http://localhost:3000/items -H "Content-Type: application/json" -d '{"productId": 1}'
+  133  curl -X PUT http://localhost:3000/items/1
+  134  curl -x GET http://localhost:3000/items
+  135  curl --noproxy "*" -X GET http://localhost:3000/items
+  136  curl -X POST http://localhost:3000/items/1
+  137  clear
+  138  curl -X PUT http://localhost:3000/items/1
+  139  ccurl --noproxy "*" -X GET http://localhost:3000/items
+  140  curl --noproxy "*" -X GET http://localhost:3000/items
+  141  curl -X POST http://localhost:3000/items -H "Content-Type: application/json" -d '{"productId": 1}'
+  142  curl -X PUT http://localhost:3000/items/1
+  143  curl -X DELETE http://localhost:3000/items/1
+  144  npm init -y
+  145  npm install express axios
+  146  node index.js
+  147  git add .
+  148  git commit -m "FrontEnd casi terminado"
+  149  git push
+  150  cd Client/
+  151  npm run dev
+  152  git add .
+  153  git commit -m 'Terminado'
+  154  git push
+  155  git commit -m 'Archivo de Insomnia'
+  156  git add .
+  157  git commit -m 'Archivo de Insomnia'
+  158  git push
+  159  cd Client/
+  160  npm dev run
+  161  npm run deb
+  162  npm run dev
+  163  ssh-keygen -t ed25519 -C "tu_email@example.com"
+  164  mkdir -p ~/.ssh
+  165  ssh-keygen -t ed25519 -C "carlosrrivas3@gmail.com"
+  166  ssh-keygen -t ed25519 -C "carlosrrivas3@gmail.com" -f ~/.ssh/id_ed25519_digital_ocean
+  167  cat ~/.ssh/id_ed25519_digital_ocean.pub
+  168  ssh -i ~/.ssh/id_ed25519_digital_ocean root@206.189.178.36
+  169  git pull
+  170  cd Server/
+  171  node index.js
+  172  npm run dev
+  173  cd Documents/
+  174  ls
+  175  cd 02-2024-parcial-2-secci-n-2-carlomi/
+  176  cd Server/
+  177  node index.js
+  178  cd Documents/
+  179  cd 02-2024-parcial-2-secci-n-2-carlomi/
+  180  cd Server/
+  181  node index.js
+  182  ssh -i ~/.ssh/id_ed25519_digital_ocean root@206.189.178.36
+  183  npm run dev
+  184  git log
+  185  sudo apt-get update
+  186  sudo apt-get install ca-certificates curl
+  187  sudo install -m 0755 -d /etc/apt/keyrings
+  188  sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+  189  sudo chmod a+r /etc/apt/keyrings/docker.asc
+  190  echo   "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
+  191    $(. /etc/os-release && echo "$VERSION_CODENAME") stable" |   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+  192  sudo apt-get update
+  193  sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  194  sudo docker run hello-world
+  195  sudo apt-get update
+  196  uname -m
+  197  sudo apt-get install ./docker-desktop-x86_64.deb
+  198  sudo apt-get install ./docker-desktop-amd64.deb
+  199  sudo docker run hello-world
+  200  systemctl --user start docker-desktop
+  201  dpkg -l | grep -i docker
+  202  sudo apt-get purge -y docker-engine docker docker.io docker-ce docker-ce-cli docker-compose-plugin
+  203  sudo apt-get autoremove -y --purge docker-engine docker docker.io docker-ce docker-compose-plugin
+  204  sudo rm -rf /var/lib/docker /etc/docker
+  205  sudo rm /etc/apparmor.d/docker
+  206  sudo groupdel docker
+  207  sudo rm -rf /var/run/docker.sock
+  208  sudo rm -rf /var/lib/containerd
+  209  sudo rm -r ~/.docker
+  210  dpkg -l | grep -i docker
+  211  sudo apt-get purge -y docker-buildx--plugin
+  212  sudo apt-get purge -y docker-buildx-plugin
+  213  dpkg -l | grep -i docker
+  214  sudo apt-get update
+  215  cd Downloads
+  216  sudo apt-get install ./docker-desktop-amd64.deb
+  217  cd ..
+  218  dpkg -l | grep -i docker
+  219  sudo apt-get autoremove -y --purge docker-engine docker docker.io docker-ce docker-compose-plugin
+  220  dpkg -l | grep -i docker
+  221  sudo apt-get purge -y docker-engine docker docker.io docker-ce docker-ce-cli docker-compose-plugin
+  222  dpkg -l | grep -i docker
+  223  sudo apt-get purge -y docker-buildx-plugin
+  224  modprobe kvm
+  225  modprobe kvm_amd
+  226  lsmod | grep kvm
+  227  ls -al /dev/kvm
+  228  sudo usermod -aG kvm $USER
+  229  sudo apt update
+  230  sudo apt upgrade
+  231  sudo apt install ubuntu-gnome-desktop
+  232  sudo reboot
+  233  git clone https://github.com/UCASV/02-2024-programaci-n-web-lab7-api-carlomi
+  234  sudo docker
+  235  sudo docker ps
+  236  sudo docker ps -a
+  237  clear
+  238  cd ..
+  239  clear
+  240  sudo docker ps -a
+  241  clear
+  242  docker run -d --name LaboWeb -e MONGO_INITDB_ROOT_USERNAME=carlomi -e MONGO_INITDB_ROOT_PASSWORD=chibirobo -p 27017:27017 -v mongodb_data:/data/db mongo:latest
+  243  docker run --help
+  244  clear
+  245  docker run -d --name LaboWeb -e MONGO_INITDB_ROOT_USERNAME=carlomi -e MONGO_INITDB_ROOT_PASSWORD=chibirobo -p 27017:27017 -v mongodb_data:/data/db mongo:latest
+  246  sudo docker run -d --name LaboWeb -e MONGO_INITDB_ROOT_USERNAME=carlomi -e MONGO_INITDB_ROOT_PASSWORD=chibirobo -p 27017:27017 -v mongodb_data:/data/db mongo:latest
+  247  npm init -y
+  248  npm install express mongoose dotenv
+  249  cd Laboratorio-07/
+  250  npm i
+  251  npm run dev
+  252  cd ..
+  253  npm run dev
+  254  clear
+  255  node app.js
+  256  cd Laboratorio-07/
+  257  node app.js
+  258  git add .
+  259  git commit -m "Tarea 1 terminada"
+  260  git push
+  261  node app.js
+  262  git clone https://github.com/UCASV/programacion-web-lab8-react-express-carlomi.git
+  263  cd Frontend/
+  264  npm install
+  265  cd ..
+  266  cd Backend/
+  267  npm install
+  268  cd ..
+  269  cd Backend/
+  270  npm install cors
+  271  cd Backend/
+  272  npm run dev
+  273  cd Frontend/
+  274  npm run dev
+  275  docker ps -a
+  276  sudo docker ps -a
+  277  sudo docker run
+  278  sudo docker ps -a
+  279  sudo docker start LaboWeb
+  280  cd Documents/
+  281  ls
+  282  cd programacion-web-lab8-react-express-carlomi
+  283  git add .
+  284  git commit -m 'Hooks agregados'
+  285  git config --global user.email 00001323@uca.edu.sv
+  286  git config --global user.name 'Carlos Rivas'
+  287  git push
+  288  sudo docker start LaboWeb
+  289  cd Backend/
+  290  npm install
+  291  cd ..
+  292  cd Frontend/
+  293  npm install
+  294  npm run dev
+  295  cd Backend/
+  296  npm run deb
+  297  npm run dev
+  298  nodeapp.js
+  299  node app.js
+  300  npm run dev
+  301  npm install
+  302  npm run dev
+  303  ls
+  304  npm i -g nodemon
+  305  npm i
+  306  npm run dev
+  307  node app.js
+  308  npm run dev
+  309  sudo npm i -g nodemon
+  310  npm run dev
+  311  git clone https://github.com/UCASV/programacion-web-lab9-autenticaci-n-carlomi.git
+  312  git config --global user.email "00001323@uca.edu.sv"
+  313  git config --global user.name "Carlos Rivas"
+  314  git add .
+  315  ls
+  316  cd programacion-web-lab9-autenticaci-n-carlomi
+  317  git add.
+  318  git add .
+  319  git commit -m "Labo terminado"
+  320  git push
+  321  sudo docker
+  322  sudo docker desktop
+  323  systemctl --user start docker-desktop
+  324  cd Downloads/
+  325  ls
+  326  sudo dpkg -i virtualbox-7.1_7.1.4-165100~Ubuntu~noble_amd64.deb 
+  327  clear
+  328  sudo add-apt-repository universe
+  329  sudo apt update
+  330  sudo apt install liblzf1 libqt5help5 libqt5opengl5 libqt5printsupport5 libqt5xml5 libtpms0
+  331  sudo dpkg -i virtualbox-7.1_7.1.4-165100~Ubuntu~noble_amd64.deb
+  332  sudo apt install liblzf1 libqt6core6t64 libqt6dbus6t64 libqt6gui6t64 libqt6help6 libqt6printsupport6t64 libqt6statemachine6 libqt6widgets6t64 libqt6xml6t64 libtpms0 
+  333  sudo apt --fix-broken install
+  334  sudo apt install liblzf1 libqt6core6t64 libqt6dbus6t64 libqt6gui6t64 libqt6help6 libqt6printsupport6t64 libqt6statemachine6 libqt6widgets6t64 libqt6xml6t64 libtpms0 
+  335  sudo dpkg -i virtualbox-7.1_7.1.4-165100~Ubuntu~noble_amd64.deb
+  336  virtualbox
+  337  sudo /sbin/vboxconfig
+  338  ssh carlomi@127.0.0.1 -p 2222
+  339  sudo ssh carlomi@127.0.0.1 -p 2222
+  340  ssh carlomi@127.0.0.1 -p 2222
+  341  cd  Downloads/
+  342  sudo /sbin/vboxconfig
+  343  sudo apt install liblzf1 libqt6core6t64 libqt6dbus6t64 libqt6gui6t64 libqt6help6 libqt6printsupport6t64 libqt6statemachine6 libqt6widgets6t64 libqt6xml6t64 libtpms0 
+  344  virtualbox
+  345  cd ..
+  346  git clone https://github.com/carlomi/Laboratorio-11-pw.git
+  347  cd Laboratorio-11-pw/
+  348  cd ..
+  349  git clone https://github.com/UCASV/02-2024-programaci-n-web-lab11-vercel-deploy-carlomi
+  350  cd Laboratorio-11-pw/
+  351  git add .
+  352  git commit -m "Cambios agregados"
+  353  git push
+  354  npm run dev
+  355  cd BiteMarket/
+  356  npm run dev
+  357  cd BiteMarket/
+  358  npm i react-icons
+  359  npm run dev
+  360  git clone https://github.com/UCASV/pw-proyecto-frontend-team-sangre.git
+  361  cd BiteMarket/
+  362  npm dev run
+  363  npm run dev
+  364  git commit .
+  365  git add .
+  366  git commit -m "Contacto"
+  367  git push
+  368  npm install
+  369  cd public/
+  370  npm install
+  371  git checkout 
+  372  git checkout develop
+  373  git pull
+  374  npm run dev
+  375  git pull
+  376  git checkout Carlomi 
+  377  git pull
+  378  git clone https://github.com/UCASV/programaci-n-web-0-2024-proyecto-backend-team-sangre.git
+  379  cd ..
+  380  git clone --branch develop https://github.com/UCASV/pw-proyecto-frontend-team-sangre.git
+  381  npm install
+  382  git pull
+  383  npm start
+  384  git config pull.rebase false
+  385  npm install socket.io-client
+  386  git pull origin main
+  387  git pull
+  388  git switch develop 
+  389  git merge origin/feature/empleados/login 
+  390  git pull
+  391  git switch main 
+  392  git pull
+  393  git merge develop 
+  394  npm install react-router-dom
+  395  npm install react-slick slick-carousel
+  396  npm install dotenv
+  397  git pull
+  398  git switch main
+  399  git merge develop
+  400  git statys
+  401  git statuys
+  402  git status
+  403  git pull
+  404  gitconfig oull.rebase false
+  405  gitconfig pull.rebase false
+  406  git config pull.rebase false
+  407  git pull
+  408  npm run dev
+  409  npm install dotenv
+  410  npm run dev
+  411  git clone https://github.com/Cbug18/Llaves.git
+  412  ls
+  413  cd Llaves/
+  414  gpg --import ./eliaskey.asc
+  415  gpg --list-keys
+  416  gpg --edit-key 6786E57935FE61319CA19FF319F9D34C9DF23810
+  417  history > history.txt
